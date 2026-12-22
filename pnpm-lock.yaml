@@ -20,7 +20,7 @@ importers:
         version: 9.1.2(@types/node@26.3.0)(astro@7.4.7(@types/node@26.3.0)(jiti@2.7.0)(yaml@2.9.0))(jiti@2.7.0)(svelte@5.63.0(@typescript-eslint/types@8.68.0))(typescript@6.0.3)(yaml@2.9.0)
       '@dicebear/core':
         specifier: ^10.6.1
-        version: 10.6.1
+        version: 10.7.2
       '@dicebear/styles':
         specifier: ^10.5.0
         version: 10.6.0
@@ -387,8 +387,8 @@ packages:
     resolution: {integrity: sha512-tEj8X2No2A1c9NDnZECxiiJ8TP3vmFlN9tLlLeSaMqVW4tUmVG2R4qpv/eP4zymWxnymYLkLcIYVV0VcWj3RCQ==}
     engines: {node: '>= 20.12.0'}
 
-  '@dicebear/core@10.6.1':
-    resolution: {integrity: sha512-AMhre1Hj83y3KTyhdOQeU0Dc81pw3rMCvm7tKBz+pE+N3nOusRDcQBfRsf67w+GYBI/dHq7eeezzDQHUjoC5XA==}
+  '@dicebear/core@10.7.2':
+    resolution: {integrity: sha512-d3dehNPFMWg80JMsPeV43xWcThDdBZWAjqIvngYHKWuvBJ4QSqqiVluof7eSZcjzBKDwwDWjOSdIcuxsNgzVfQ==}
     engines: {node: '>=22.0.0'}
 
   '@dicebear/styles@10.6.0':
@@ -3096,7 +3096,7 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 2.0.0
 
-  '@dicebear/core@10.6.1': {}
+  '@dicebear/core@10.7.2': {}
 
   '@dicebear/styles@10.6.0': {}
 
